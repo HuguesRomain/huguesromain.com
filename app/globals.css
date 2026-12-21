@@ -620,3 +620,141 @@ html:not([data-intro]) .splash-intro {
 html[data-intro="1"] body {
   overflow: hidden;
 }
+
+/* Folded corner (top right) opening onto /tiny-world */
+@property --peel {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 0px;
+}
+.peel {
+  --peel: 104px;
+  --peel-crease: #c9c5c0;
+  --peel-light: #ffffff;
+  --peel-paper: #f3f2f1;
+  --peel-edge: #dddad6;
+  --peel-accent: #c2400a;
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 40;
+  width: var(--peel);
+  height: var(--peel);
+  color: var(--text);
+  transition: --peel 0.5s cubic-bezier(0.3, 1.35, 0.5, 1);
+}
+html[data-theme="dark"] .peel {
+  --peel-crease: #131314;
+  --peel-light: #4a4a4e;
+  --peel-paper: #333336;
+  --peel-edge: #232325;
+  --peel-accent: #ff9468;
+}
+.peel-world {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  clip-path: polygon(0 0, 100% 0, 100% 100%);
+  background: linear-gradient(200deg, #9cbabc, #d8e4e1);
+}
+html[data-theme="dark"] .peel-world {
+  background: linear-gradient(200deg, #0c1020, #1d2540);
+}
+.peel-room {
+  position: absolute;
+  top: calc(var(--peel) * -0.2);
+  right: calc(var(--peel) * -0.56);
+  width: calc(var(--peel) * 2.05);
+  aspect-ratio: 1.1;
+  background: url("/images/tiny-world-day.webp") center / contain no-repeat;
+}
+html[data-theme="dark"] .peel-room {
+  background-image: url("/images/tiny-world-night.webp");
+  filter: brightness(1.45);
+}
+/* shade cast by the flap along the fold */
+.peel-world::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top right,
+    rgba(10, 16, 24, 0.5) 50%,
+    rgba(10, 16, 24, 0.14) 57%,
+    transparent 66%
+  );
+}
+.peel-flap {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  filter: drop-shadow(-3px 5px 6px rgba(0, 0, 0, 0.2));
+}
+.peel-text {
+  position: absolute;
+  left: 42%;
+  top: 58%;
+  transform: translate(-50%, -50%) rotate(45deg);
+  text-align: center;
+  white-space: nowrap;
+  font-size: calc(var(--peel) * 0.093);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+.peel-text > span {
+  display: block;
+  font-size: 0.86em;
+  font-weight: 500;
+  color: var(--peel-accent);
+}
+/* fixed only when the 760px column leaves room beside it */
+@media (min-width: 1120px) {
+  .peel {
+    --peel: 156px;
+    position: fixed;
+  }
+  .peel-text {
+    font-size: calc(var(--peel) * 0.083);
+  }
+}
+@media (hover: hover) {
+  .peel:hover {
+    --peel: 290px;
+  }
+}
+.peel:focus-visible {
+  --peel: 290px;
+  outline: none;
+}
+.peel:focus-visible .peel-text {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.peel[data-opening] {
+  --peel: 230vmax;
+  position: fixed;
+  z-index: 90;
+  transition: --peel 0.62s cubic-bezier(0.6, 0, 0.7, 0.4);
+}
+/* the room grows to fill the screen, centered, while the page peels away */
+.peel[data-opening] .peel-room {
+  top: calc(50vh - 58vmax);
+  right: calc(50vw - 62vmax);
+  width: 124vmax;
+  transition:
+    top 0.62s ease-in,
+    right 0.62s ease-in,
+    width 0.62s ease-in;
+}
+.peel[data-opening] .peel-text {
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+@media (prefers-reduced-motion: reduce) {
+  .peel {
+    transition: none;
+  }
+}

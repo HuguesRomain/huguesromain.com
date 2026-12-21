@@ -7,6 +7,7 @@ const nextConfig: NextConfig = {
     return [
       { source: "/CV-Hugues-Romain-FR.pdf", destination: "/cv-hugues-romain-fr.pdf" },
       { source: "/CV-Hugues-Romain-EN.pdf", destination: "/cv-hugues-romain-en.pdf" },
+      { source: "/tiny-world", destination: "/tiny-world/index.html" },
     ];
   },
   turbopack: {

@@ -5,6 +5,7 @@ import "../globals.css";
 import { GlassFilter } from "@/components/ui/glass-filter";
 import { SiteNav } from "@/components/site-nav";
 import { SplashIntro } from "@/components/splash-intro";
+import { TinyWorldCorner } from "@/components/tiny-world-corner";
 import { getProfile, isLocale, LOCALES } from "@/content/get-profile";
 import { localeAlternates, SITE_URL } from "@/lib/site";
 
@@ -100,6 +101,7 @@ export default async function LocaleLayout({
         <SplashIntro />
         <GlassFilter />
         <SiteNav locale={locale} />
+        <TinyWorldCorner locale={locale} />
         <main className="relative z-10 flex-1">{children}</main>
       </body>
     </html>

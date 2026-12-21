@@ -33,5 +33,5 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/((?!api|_next|images|favicon\\.ico|robots\\.txt|sitemap\\.xml|.*\\..*).*)"],
+  matcher: ["/((?!api|_next|images|tiny-world|favicon\\.ico|robots\\.txt|sitemap\\.xml|.*\\..*).*)"],
 };
