@@ -8,8 +8,8 @@ const HREF = "/tiny-world";
 const OPEN_MS = 620;
 
 /**
- * Folded page corner, top right. The page peels back over the 3D room served
- * from public/tiny-world (synced by the tiny world project's sync-site.sh).
+ * Folded page corner, top right. The page peels back over the 3D room, a
+ * separate Vercel project that next.config.ts rewrites to /tiny-world.
  */
 export function TinyWorldCorner({ locale }: { locale: Locale }) {
   const pathname = usePathname() ?? "";
