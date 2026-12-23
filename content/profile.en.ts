@@ -66,7 +66,7 @@ export const profileEn: Profile = {
     {
       slug: "stratbuy",
       title: "StratBuy",
-      role: "Product design, engineering & strategy (freelance)",
+      role: "Consultant & Product Engineer",
       period: "2026",
       context:
         "SaaS platform for managing procurement, which I build and support, from product to business strategy.",
@@ -244,7 +244,7 @@ export const profileEn: Profile = {
     },
   ],
   stack: [
-    { label: "Languages", items: ["TypeScript", "JavaScript", "Python", "SQL"] },
+    { label: "Languages", items: ["TypeScript", "JavaScript", "Swift", "Python", "Go", "PHP", "SQL"] },
     {
       label: "Front",
       items: [
@@ -262,6 +262,7 @@ export const profileEn: Profile = {
       items: [
         "FastAPI",
         "NestJS",
+        "Symfony",
         "Node.js",
         "PostgreSQL / Supabase",
         "Prisma",

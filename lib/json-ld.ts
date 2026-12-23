@@ -29,10 +29,13 @@ export function personJsonLd() {
       "TypeScript",
       "JavaScript",
       "Python",
+      "Go",
+      "PHP",
       "SQL",
       "AI agents",
       "React",
       "Next.js",
+      "Symfony",
     ],
     address: {
       "@type": "PostalAddress",

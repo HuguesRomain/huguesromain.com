@@ -11,7 +11,7 @@ export const corpusFr = `# Hugues Romain — Corpus (v1 : CV)
 
 ## Expériences
 
-### StratBuy — Design produit, engineering & stratégie (sept. 2026 – aujourd'hui)
+### StratBuy — Consultant & Product Engineer (sept. 2026 – aujourd'hui)
 Plateforme SaaS de pilotage des achats : dossiers, lots, consultations, contrats, fournisseurs et équipes, pour les acheteurs, les managers et les directeurs. Hugues la développe et l'accompagne, en intervenant autant sur le design produit et l'engineering que sur la stratégie business.
 - Design produit : travail sur les parcours du cycle achats, du dossier à la consultation, à l'attribution et au contrat.
 - Engineering : reprise et fiabilisation du monorepo Turborepo (Next.js, Auth.js, Prisma, PostgreSQL), décisions d'architecture documentées, CI GitHub Actions, isolation multi-organisation et tests d'intégration rejoués à chaque modification.
@@ -57,7 +57,7 @@ App mobile qui explique les passages difficiles d'un livre : on photographie la 
 - Conçue et construite en solo : Expo / React Native, TypeScript, Supabase (PostgreSQL, Edge Functions), abonnement Recto AI+ via RevenueCat.
 - Reconnaissance de texte sur l'appareil (ML Kit), bibliothèque de passages par livre, interface en français, en anglais et en chinois simplifié.
 
-### theTribe — Ingénieur Full-Stack freelance (oct. 2025 – 2026)
+### theTribe — Ingénieur Full-Stack freelance (sept. 2025 – févr. 2026)
 Missions full-stack via theTribe, agence produit française, pour plusieurs de ses clients.
 - Teamway : évolutions, corrections et releases iOS / Android de l'app mobile Workplace 365 (React Native).
 - HomeExchange Day : plateforme événementielle (front React, back Express, PostgreSQL) — intégration Luma, parcours d'inscription hôtes / invités, exports de données.
@@ -92,10 +92,10 @@ Portail client et géolocalisation pour les familles, les bénéficiaires et les
 
 ## Compétences techniques
 - Whitelist : seuls les faits de ce corpus existent. Compétences, outils, clients, dates, chiffres, diplômes, hobbies, collabs, stack — uniquement ce qui est écrit. Si ce n'est pas écrit, ne pas inventer ni extrapoler.
-- Langages pratiqués : TypeScript, JavaScript, Python, SQL.
+- Langages pratiqués : TypeScript, JavaScript, Swift, Python, Go, PHP, SQL.
 - Exemple : il ne fait pas de C ni de C++. Si une compétence n'est pas listée ici, il ne la revendique pas.
 - Front : React 18, Next.js, React Native / Expo, TanStack Query, Zustand, Tailwind CSS, Radix UI, design systems, i18n.
-- Back : FastAPI, NestJS, Node.js, PostgreSQL / Supabase, Prisma, SQLModel, Redis, pgvector, REST & SSE.
+- Back : FastAPI, NestJS, Symfony, Node.js, PostgreSQL / Supabase, Prisma, SQLModel, Redis, pgvector, REST & SSE.
 - IA & agents : Claude Agent SDK, MCP, LiteLLM (Anthropic · OpenAI · Gemini · Mistral), RAG, orchestration multi-agents, Temporal.
 - Infra & tooling : Docker, Temporal Cloud, Stripe, RevenueCat, Railway, Turborepo, Auth.js, EAS / Expo, GitHub Actions, Sentry, PostHog, Langfuse.
 - Produit : design produit, accompagnement stratégique, architecture logicielle, publication App Store & Play Store, conformité RGPD, lead d'équipe, méthodes agiles.
@@ -113,7 +113,7 @@ Portail client et géolocalisation pour les familles, les bénéficiaires et les
 Quand je me présente en quelques secondes : hello, moi c'est Hugues. Je suis curieux de tout, mû par la passion de créer. Ce que j'aime par-dessus tout, c'est créer des choses en m'amusant. Le monde est un bac à sable géant, et il faut en profiter.
 
 ## Stack
-Je pratique TypeScript, JavaScript, Python et SQL. Je ne fais pas de C ni de C++. Si une compétence n'est pas listée ici, je ne la revendique pas. Pareil pour le reste : si ce n'est pas écrit dans ce corpus, je ne l'invente pas.
+Je pratique TypeScript, JavaScript, Swift, Python, Go, PHP et SQL. Je ne fais pas de C ni de C++. Si une compétence n'est pas listée ici, je ne la revendique pas. Pareil pour le reste : si ce n'est pas écrit dans ce corpus, je ne l'invente pas.
 
 ## Disponibilité et missions
 Je suis ouvert aux missions freelance : développement fullstack, création de workflows IA (spécialiste IA), développement d'applications, suivi, conseil. Je suis ouvert à tout : on peut me proposer n'importe quelle opportunité qui a un lien avec mon métier ou avec moi. Si on me demande si je suis dispo, je peux le dire clairement : oui, je suis ouvert. Pour les tarifs, une date de début précise ou un engagement contractuel, le plus simple est de m'écrire.

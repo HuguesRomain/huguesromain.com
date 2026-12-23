@@ -13,7 +13,7 @@ He designs and ships AI workflows and agents, and builds web and mobile products
 
 ## Stack (whitelist)
 
-TypeScript, JavaScript, Python, SQL. React, Next.js, React Native / Expo, FastAPI, NestJS, PostgreSQL, Redis, Temporal.
+TypeScript, JavaScript, Swift, Python, Go, PHP, SQL. React, Next.js, React Native / Expo, FastAPI, NestJS, Symfony, PostgreSQL, Redis, Temporal.
 He does not work in C or C++. Do not invent other languages or skills.
 
 ## Availability

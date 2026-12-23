@@ -11,7 +11,7 @@ export const corpusEn = `# Hugues Romain — Corpus (v1: résumé)
 
 ## Experience
 
-### StratBuy — Product design, engineering & strategy (Sept. 2026 – present)
+### StratBuy — Consultant & Product Engineer (Sept. 2026 – present)
 SaaS platform for managing procurement: sourcing files, lots, tenders, contracts, suppliers and teams, for buyers, managers and directors. Hugues builds and supports it, working on product design and engineering as much as on business strategy.
 - Product design: work on the procurement flows, from the sourcing file through tender and award to the contract.
 - Engineering: took over and hardened the Turborepo monorepo (Next.js, Auth.js, Prisma, PostgreSQL), documented architecture decisions, GitHub Actions CI, multi-organisation isolation and integration tests replayed on every change.
@@ -57,7 +57,7 @@ Mobile app that explains the hard passages of a book: photograph the page, highl
 - Designed and built solo: Expo / React Native, TypeScript, Supabase (PostgreSQL, Edge Functions), Recto AI+ subscription through RevenueCat.
 - On-device text recognition (ML Kit), a library of passages per book, interface in French, English and Simplified Chinese.
 
-### theTribe — Freelance Full-Stack Engineer (Oct. 2025 – 2026)
+### theTribe — Freelance Full-Stack Engineer (Sept. 2025 – Feb. 2026)
 Full-stack missions through theTribe, a French product agency, for several of its clients.
 - Teamway: features, fixes and iOS / Android releases for the Workplace 365 mobile app (React Native).
 - HomeExchange Day: event platform (React frontend, Express backend, PostgreSQL) — Luma integration, host / guest registration flows, data exports.
@@ -92,10 +92,10 @@ Client portal and location tools for families, beneficiaries and caregivers.
 
 ## Technical skills
 - Whitelist: only the facts in this corpus exist. Skills, tools, clients, dates, figures, degrees, hobbies, collaborations, stack — only what is written. If it is not written, do not invent or extrapolate.
-- Languages he practices: TypeScript, JavaScript, Python, SQL.
+- Languages he practices: TypeScript, JavaScript, Swift, Python, Go, PHP, SQL.
 - Example: he does not do C or C++. If a skill is not listed here, he does not claim it.
 - Front-end: React 18, Next.js, React Native / Expo, TanStack Query, Zustand, Tailwind CSS, Radix UI, design systems, i18n.
-- Back-end: FastAPI, NestJS, Node.js, PostgreSQL / Supabase, Prisma, SQLModel, Redis, pgvector, REST & SSE.
+- Back-end: FastAPI, NestJS, Symfony, Node.js, PostgreSQL / Supabase, Prisma, SQLModel, Redis, pgvector, REST & SSE.
 - AI & agents: Claude Agent SDK, MCP, LiteLLM (Anthropic · OpenAI · Gemini · Mistral), RAG, multi-agent orchestration, Temporal.
 - Infra & tooling: Docker, Temporal Cloud, Stripe, RevenueCat, Railway, Turborepo, Auth.js, EAS / Expo, GitHub Actions, Sentry, PostHog, Langfuse.
 - Product: product design, strategic support, software architecture, App Store & Play Store publishing, GDPR compliance, team leadership, agile methods.
@@ -113,7 +113,7 @@ Client portal and location tools for families, beneficiaries and caregivers.
 When I introduce myself in a few seconds: hello, I'm Hugues. I'm curious about pretty much everything, driven by the passion to create. What I love most is making things while having fun. The world is a giant sandbox, and we should enjoy it.
 
 ## Stack
-I work with TypeScript, JavaScript, Python and SQL. I don't do C or C++. If a skill is not listed here, I don't claim it. Same for everything else: if it isn't written in this corpus, I don't invent it.
+I work with TypeScript, JavaScript, Swift, Python, Go, PHP and SQL. I don't do C or C++. If a skill is not listed here, I don't claim it. Same for everything else: if it isn't written in this corpus, I don't invent it.
 
 ## Availability and missions
 I'm open to freelance work: full-stack development, building AI workflows (AI specialist), app development, ongoing support, consulting. I'm open to anything: anyone can reach out about an opportunity that relates to my work or to me. If someone asks whether I'm available, I can say it plainly: yes, I'm open. For rates, a precise start date, or a contractual commitment, the easiest is to email me.
