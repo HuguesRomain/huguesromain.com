@@ -83,7 +83,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-body::before {
+.page-glow::before {
   content: "";
   pointer-events: none;
   position: fixed;
@@ -96,7 +96,7 @@ body::before {
   );
 }
 
-html[data-theme="dark"] body::before {
+html[data-theme="dark"] .page-glow::before {
   background: radial-gradient(
     1100px 560px at 50% -8%,
     rgba(255, 107, 51, 0.18),
@@ -619,4 +619,176 @@ html:not([data-intro]) .splash-intro {
 }
 html[data-intro="1"] body {
   overflow: hidden;
+}
+
+/* The page as the picture on a screen of the 3D room (lib/tiny-world.ts) */
+.tiny-world-frame {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  width: 100vw; /* scrollbar included: it goes away when the page is pinned */
+  height: 100%;
+  border: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+html[data-tiny-world] .tiny-world-frame {
+  z-index: 1;
+  opacity: 1;
+}
+html[data-tiny-world="room"] .tiny-world-frame {
+  pointer-events: auto;
+}
+html[data-tiny-world] #site-stage {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  width: var(--stage-w);
+  height: var(--stage-h);
+  overflow: hidden;
+  border-right: var(--stage-gutter) solid var(--bg);
+  background: var(--bg);
+  transform-origin: 0 0;
+  pointer-events: none;
+  will-change: transform;
+}
+html[data-tiny-world] #site-stage > main {
+  top: var(--stage-y);
+  flex: none;
+}
+html[data-tiny-world="room"] #site-stage {
+  visibility: hidden;
+}
+
+/* Shiny button to the tiny world: only transforms move, so it keeps running
+   while the room loads */
+.shiny-button {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 999px;
+  color: #fff;
+  transition: transform 0.35s cubic-bezier(0.3, 1.5, 0.5, 1);
+}
+.shiny-button-rim,
+.shiny-button-glow {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  border-radius: inherit;
+}
+.shiny-button-rim::before,
+.shiny-button-glow::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 150%;
+  aspect-ratio: 1;
+  background: conic-gradient(
+    #ff6b33,
+    #ffd9a0 12%,
+    #fff 16%,
+    #ffd9a0 20%,
+    #ff6b33 34%,
+    #d8407e 50%,
+    #ffb27a 62%,
+    #fff 66%,
+    #ffb27a 70%,
+    #ff6b33
+  );
+  transform: translate(-50%, -50%);
+  animation: shiny-turn 5s linear infinite;
+}
+.shiny-button-glow {
+  z-index: -2;
+  inset: 3px 6px -5px;
+  opacity: 0.55;
+  filter: blur(12px);
+  transition: opacity 0.3s;
+}
+.shiny-button-face {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin: 2px;
+  padding: 0 19px;
+  overflow: hidden;
+  border-radius: inherit;
+  background:
+    radial-gradient(90% 120% at 50% -55%, rgba(255, 255, 255, 0.5), transparent 70%),
+    linear-gradient(180deg, #2c2422, #0e0b0a);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+.shiny-button-sheen {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    105deg,
+    transparent 40%,
+    rgba(255, 255, 255, 0.55) 50%,
+    transparent 60%
+  );
+  transform: translateX(-100%);
+  animation: shiny-sheen 4.2s ease-in-out infinite;
+}
+.shiny-button[data-waiting] .shiny-button-sheen {
+  animation: shiny-sheen-fast 0.9s linear infinite;
+}
+.shiny-button:active {
+  transform: scale(0.97);
+}
+.shiny-button:focus-visible {
+  outline-offset: 4px;
+}
+@media (hover: hover) {
+  .shiny-button:hover {
+    transform: scale(1.03);
+  }
+  .shiny-button:hover .shiny-button-glow {
+    opacity: 0.9;
+  }
+}
+@keyframes shiny-turn {
+  from {
+    transform: translate(-50%, -50%) rotate(0turn);
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(1turn);
+  }
+}
+@keyframes shiny-sheen {
+  0%,
+  55% {
+    transform: translateX(-100%);
+  }
+  85%,
+  100% {
+    transform: translateX(100%);
+  }
+}
+@keyframes shiny-sheen-fast {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(100%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .shiny-button,
+  .shiny-button-rim::before,
+  .shiny-button-glow::before,
+  .shiny-button-sheen {
+    transition: none;
+    animation: none;
+  }
 }

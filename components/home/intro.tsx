@@ -1,32 +1,36 @@
 import Image from "next/image";
 import type { Profile } from "@/content/types";
 import { ProfileChat } from "./profile-chat";
+import { TinyWorldButton } from "./tiny-world-button";
 
 export function Intro({ profile }: { profile: Profile }) {
   const fr = profile.locale === "fr";
   return (
     <header className="flex flex-col gap-6">
-      <div className="flex items-center gap-4">
-        <div className="relative size-14 shrink-0 overflow-hidden rounded-full border border-surface-border">
-          <Image
-            src={profile.about.portrait}
-            alt={profile.about.portraitAlt}
-            fill
-            sizes="56px"
-            className="object-cover"
-            priority
-          />
+      <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-6">
+        <div className="flex items-center gap-4">
+          <div className="relative size-14 shrink-0 overflow-hidden rounded-full border border-surface-border">
+            <Image
+              src={profile.about.portrait}
+              alt={profile.about.portraitAlt}
+              fill
+              sizes="56px"
+              className="object-cover"
+              priority
+            />
+          </div>
+          <div className="flex flex-col">
+            <h1 className="text-[22px] font-semibold tracking-[-0.02em]">
+              {profile.name}
+            </h1>
+            <p className="text-[15px] text-text-muted">
+              {fr
+                ? "Senior Software Engineer · AI Specialist"
+                : "Senior Software Engineer · AI Specialist"}
+            </p>
+          </div>
         </div>
-        <div className="flex flex-col">
-          <h1 className="text-[22px] font-semibold tracking-[-0.02em]">
-            {profile.name}
-          </h1>
-          <p className="text-[15px] text-text-muted">
-            {fr
-              ? "Senior Software Engineer · AI Specialist"
-              : "Senior Software Engineer · AI Specialist"}
-          </p>
-        </div>
+        <TinyWorldButton locale={profile.locale} />
       </div>
       <div className="flex items-center gap-2.5">
         <span className="relative flex size-2">

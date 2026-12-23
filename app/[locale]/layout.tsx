@@ -97,10 +97,13 @@ export default async function LocaleLayout({
         />
       </head>
       <body className="flex min-h-full flex-col bg-bg font-sans text-text">
-        <SplashIntro />
-        <GlassFilter />
-        <SiteNav locale={locale} />
-        <main className="relative z-10 flex-1">{children}</main>
+        {/* the whole page, which lib/tiny-world.ts shrinks onto a 3D screen */}
+        <div id="site-stage" className="page-glow flex flex-1 flex-col">
+          <SplashIntro />
+          <GlassFilter />
+          <SiteNav locale={locale} />
+          <main className="relative z-10 flex-1">{children}</main>
+        </div>
       </body>
     </html>
   );

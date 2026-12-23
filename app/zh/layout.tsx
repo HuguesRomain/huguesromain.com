@@ -22,7 +22,7 @@ export default function ChineseLayout({ children }: { children: ReactNode }) {
           }}
         />
       </head>
-      <body className="flex min-h-full flex-col bg-bg font-sans text-text">
+      <body className="page-glow flex min-h-full flex-col bg-bg font-sans text-text">
         <main className="relative z-10 flex-1">{children}</main>
       </body>
     </html>
