@@ -43,7 +43,7 @@ function TermsFr() {
       locale="fr"
       title="Conditions d'utilisation"
       intro="Ces conditions encadrent ton utilisation de Recto AI, l'application qui t'explique les passages de tes livres papier."
-      updated="7 novembre 2026"
+      updated="23 novembre 2026"
     >
       <LegalSection title="1. Éditeur">
         <p>
@@ -105,6 +105,17 @@ function TermsFr() {
           erreurs. Elles aident à comprendre un texte, sans remplacer l&apos;œuvre ni
           un avis professionnel. Vérifie ce qui compte pour toi, et signale une
           réponse problématique depuis l&apos;application ou par e-mail.
+        </p>
+        <p>
+          Pour produire ces explications et reconnaître tes livres, Recto envoie à
+          DeepSeek, un service d&apos;IA situé en Chine : le texte de la page, tes
+          passages gardés dans ce livre, tes questions, ce qui te fait décrocher, le
+          titre du livre, la photo de la couverture si tu en prends une et les
+          domaines de lecture que tu écris toi-même. La photo de ta page ne quitte
+          jamais ton téléphone. En acceptant ces conditions, tu acceptes cet envoi.
+          Tu peux le couper à tout moment dans Réglages, « Partage avec l&apos;IA » :
+          Recto ne pourra alors plus expliquer de passage. Le détail figure dans la{" "}
+          <Link href="/fr/recto/confidentialite">politique de confidentialité</Link>.
         </p>
       </LegalSection>
 
@@ -170,7 +181,7 @@ function TermsEn() {
       locale="en"
       title="Terms of Use"
       intro="These terms govern your use of Recto AI, the app that explains passages from your paper books."
-      updated="November 7, 2026"
+      updated="November 23, 2026"
     >
       <LegalSection title="1. Publisher">
         <p>
@@ -230,6 +241,17 @@ function TermsEn() {
           understand a text, but do not replace the work itself or professional advice.
           Check whatever matters to you, and report a problematic answer from the app or
           by email.
+        </p>
+        <p>
+          To produce these explanations and recognize your books, Recto sends the
+          following to DeepSeek, an AI service based in China: the text of the page,
+          the passages you kept from that book, your questions, what makes you lose
+          focus, the book title, the cover photo if you take one, and the reading
+          areas you type yourself. The photo of your page never leaves your phone. By
+          accepting these terms, you agree to this transfer. You can turn it off at
+          any time in Settings, &quot;Sharing with AI&quot;; Recto will then no longer be
+          able to explain passages. Details are in the{" "}
+          <Link href="/en/recto/confidentialite">Privacy Policy</Link>.
         </p>
       </LegalSection>
 

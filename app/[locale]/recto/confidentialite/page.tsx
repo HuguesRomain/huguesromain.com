@@ -42,7 +42,7 @@ function PrivacyFr() {
       locale="fr"
       title="Politique de confidentialité"
       intro="Ce que Recto AI collecte, pourquoi, avec qui c'est partagé et comment tu gardes la main."
-      updated="7 novembre 2026"
+      updated="24 novembre 2026"
     >
       <LegalSection title="L'essentiel">
         <ul>
@@ -81,6 +81,13 @@ function PrivacyFr() {
             habitudes de lecture, pour adapter les explications.
           </li>
           <li>
+            <strong>Provenance :</strong> ta réponse à « Comment as-tu connu Recto ? »,
+            pour savoir d&apos;où viennent nos lecteurs. Elle est enregistrée une fois
+            par installation, même sans compte, sous un identifiant tiré au hasard sur
+            ton téléphone et sans lien avec ton compte. Si tu as un compte, elle figure
+            aussi dans ton profil.
+          </li>
+          <li>
             <strong>Abonnement et usage :</strong> état de l&apos;abonnement, produit,
             date d&apos;expiration, historique d&apos;achat et compteurs d&apos;utilisation
             de l&apos;IA, pour donner accès au service et appliquer ses limites.
@@ -112,9 +119,9 @@ function PrivacyFr() {
       <LegalSection title="Bases légales">
         <p>
           Exécution du contrat pour le compte, la bibliothèque et l&apos;abonnement.
-          Consentement pour l&apos;envoi à DeepSeek. Intérêt légitime pour la sécurité et
-          la prévention des abus. Obligations légales pour ce que la loi impose de
-          conserver.
+          Consentement pour l&apos;envoi à DeepSeek. Intérêt légitime pour la sécurité,
+          la prévention des abus et la connaissance de la provenance de nos lecteurs.
+          Obligations légales pour ce que la loi impose de conserver.
         </p>
       </LegalSection>
 
@@ -157,6 +164,9 @@ function PrivacyFr() {
           données d&apos;achat chez RevenueCat, écris au support. Les prestataires
           appliquent leurs propres durées pour ce qu&apos;ils ont déjà reçu, et certaines
           données d&apos;achat peuvent être conservées pour des raisons légales.
+          La réponse sur ta provenance enregistrée avec l&apos;identifiant
+          d&apos;installation n&apos;est pas rattachée à ton compte : elle n&apos;est
+          donc pas effacée avec lui.
         </p>
       </LegalSection>
 
@@ -187,7 +197,7 @@ function PrivacyEn() {
       locale="en"
       title="Privacy Policy"
       intro="What Recto AI collects, why, who it is shared with and how you stay in control."
-      updated="November 7, 2026"
+      updated="November 24, 2026"
     >
       <LegalSection title="The essentials">
         <ul>
@@ -226,6 +236,13 @@ function PrivacyEn() {
             interest and your reading habits, to adapt the explanations.
           </li>
           <li>
+            <strong>How you found Recto:</strong> your answer to “How did you hear about
+            Recto?”, to know where our readers come from. It is recorded once per
+            installation, even without an account, under an identifier generated at
+            random on your phone and not linked to your account. If you have an account,
+            it is also part of your profile.
+          </li>
+          <li>
             <strong>Subscription and usage:</strong> subscription status, product,
             expiration date, purchase history and AI usage counters, to give access to the
             service and apply its limits.
@@ -256,8 +273,9 @@ function PrivacyEn() {
       <LegalSection title="Legal bases">
         <p>
           Performance of the contract for the account, the library and the subscription.
-          Consent for sending data to DeepSeek. Legitimate interest for security and abuse
-          prevention. Legal obligations for what the law requires us to keep.
+          Consent for sending data to DeepSeek. Legitimate interest for security, abuse
+          prevention and knowing where our readers come from. Legal obligations for what
+          the law requires us to keep.
         </p>
       </LegalSection>
 
@@ -298,6 +316,8 @@ function PrivacyEn() {
           erase purchase data held by RevenueCat, write to support. Providers apply their
           own retention periods to what they have already received, and some purchase data
           may be kept for legal reasons.
+          The answer about how you found Recto that is recorded with the installation
+          identifier is not attached to your account, so it is not erased with it.
         </p>
       </LegalSection>
 

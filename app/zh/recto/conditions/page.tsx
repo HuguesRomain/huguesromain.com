@@ -21,7 +21,7 @@ export default function RectoTermsZh() {
       locale="zh"
       title="使用条款"
       intro="本条款规范你对 Recto AI 的使用。Recto AI 是一款为你讲解纸质书段落的应用。"
-      updated="2026年11月7日"
+      updated="2026年11月23日"
     >
       <LegalSection title="1. 发布者">
         <p>
@@ -64,6 +64,9 @@ export default function RectoTermsZh() {
       <LegalSection title="4. AI 的回答">
         <p>
           讲解由系统自动生成，可能包含错误。它们帮助你理解文本，但不能替代原作或专业意见。请自行核实对你重要的内容，并可在应用内或通过电子邮件举报有问题的回答。
+        </p>
+        <p>
+          为生成讲解并识别你的书，Recto 会将以下内容发送至位于中国的 AI 服务 DeepSeek：页面文字、你在这本书中保存的段落、你的提问、让你走神的原因、书名、你拍摄的封面照片（如有），以及你自己填写的阅读领域。你的页面照片始终不会离开你的手机。接受本条款即表示你同意此项发送。你可以随时在「设置」中的「与 AI 共享」关闭此功能，届时 Recto 将无法再讲解段落。详情见<Link href="/zh/recto/confidentialite">《隐私政策》</Link>。
         </p>
       </LegalSection>
 

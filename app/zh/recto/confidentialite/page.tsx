@@ -20,7 +20,7 @@ export default function RectoPrivacyZh() {
       locale="zh"
       title="隐私政策"
       intro="Recto AI 收集什么、为什么收集、与谁共享，以及你如何掌控自己的数据。"
-      updated="2026年11月7日"
+      updated="2026年11月24日"
     >
       <LegalSection title="要点">
         <ul>
@@ -49,6 +49,9 @@ export default function RectoPrivacyZh() {
             <strong>偏好：</strong>让你读不下去的原因、你的领域和阅读习惯，用于调整讲解。
           </li>
           <li>
+            <strong>来源：</strong>你对“你是怎么知道 Recto 的？”的回答，用于了解读者从哪里来。无论有没有账号，每次安装只记录一次，并使用在你手机上随机生成、与你的账号无关的标识。如果你有账号，这个回答也会保存在你的个人资料中。
+          </li>
+          <li>
             <strong>订阅与使用情况：</strong>订阅状态、产品、到期日期、购买记录和 AI 使用计数，用于提供服务并执行使用上限。
           </li>
           <li>
@@ -68,7 +71,7 @@ export default function RectoPrivacyZh() {
 
       <LegalSection title="法律依据">
         <p>
-          账号、书架和订阅：履行合同。向 DeepSeek 发送数据：你的同意。安全和防止滥用：正当利益。法律要求保留的内容：法定义务。
+          账号、书架和订阅：履行合同。向 DeepSeek 发送数据：你的同意。安全、防止滥用和了解读者来源：正当利益。法律要求保留的内容：法定义务。
         </p>
       </LegalSection>
 
@@ -94,7 +97,7 @@ export default function RectoPrivacyZh() {
 
       <LegalSection title="保存期限">
         <p>
-          只要你的账号存在，你的数据就会被保存；当你在应用内删除账号时，数据（包括封面）会被清除。如果你使用 Apple 登录，Apple 授权也会在此时被撤销：Apple 会要求你确认。如需清除 RevenueCat 保存的购买数据，请写信给支持团队。服务提供商对已收到的内容适用各自的保存期限，部分购买数据可能因法律原因被保留。
+          只要你的账号存在，你的数据就会被保存；当你在应用内删除账号时，数据（包括封面）会被清除。如果你使用 Apple 登录，Apple 授权也会在此时被撤销：Apple 会要求你确认。如需清除 RevenueCat 保存的购买数据，请写信给支持团队。服务提供商对已收到的内容适用各自的保存期限，部分购买数据可能因法律原因被保留。与安装标识一起记录的来源回答不与你的账号关联，因此不会随账号一起删除。
         </p>
       </LegalSection>
 
